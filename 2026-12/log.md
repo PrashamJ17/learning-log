@@ -22,3 +22,7 @@
 ## TUESDAY 15TH DEC . Day - 1
 - DSA revision - all 22 pattern Done 
 - Maths - 3B1B - linear algebra - Done till Lecture 5
+- Python - Reised till Strings and its Functions - Lec-3
+
+## Wednesday 16th DEC . Day - 2
+
