@@ -18,3 +18,7 @@
 **Confused by**
 - Why VS Code kept picking other Pythons (Anaconda, an old project's environment) until I opened the right folder
 - When would I still use conda instead of uv?
+
+## TUESDAY 15TH DEC . Day - 1
+- DSA revision - all 22 pattern Done 
+- Maths - 3B1B - linear algebra - Done till Lecture 5

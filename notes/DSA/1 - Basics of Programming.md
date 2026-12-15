@@ -1,0 +1,33 @@
+#striver_beginner
+#sprint-1
+
+- Programming is basically giving instructions to computer to execute them - but details in those instructions and the order of those instructions and steps matter. 
+- correct steps + correct sequence + clear details = set of instruction --> PROGRAM 
+- Computer doesn't have common sense - the programmer must specify each and every detail that the computer must follow - its just a machine that executes - you must specify - what , how , when , where , which . 
+- A software or a program is stored physically on the computer as data on the drives - hdd or ssd . Software is the mind - that provides the behaviour , the hardware components is the body . 
+- These data take up storage in the hardware drives 
+- These software - like OS , applications , etc that remain there when the PC is switched off - is called **persistent storage**. - these files / data can still be deleted , modified , etc . 
+- OS - Operating system - coordinates access between the apps and programs - it manages application and hardware resources . 
+- RAM - Random access memory - this is a fast , temporary memory that includes a working copy of the instructions and data currently needed by running programs - this is because fetching them again and again from storage - takes time - called latency . 
+  - if some instruction or data has been recently used , then they are kept in RAM - if required and requested again - instead of reading from storage again  to reduce latency. 
+  - This process is called caching . 
+  - It has limited space , so the saved copies may be removed to make room for newer ones. 
+- CPU is the processing brain - it executes the instructions - OS is the software - instruction. 
+- program - is a set of instruction to be performed 
+- debugging - finding errors and issues within the program and fixing them 
+- The program must be converted into low-level language - basically to bits - binary - 1's and 0's for a computer to understand
+- coding languages - like cpp , python , java ,etc are abstraction to the low-level language . The compiler compiles these coding languages into machine language - high level to loe level program for machine to execute them .
+- Syntax - is just to express a solution 
+- Logical thinking - helps to devise one solution to the problem
+- ![[Screenshot 2026-12-10 at 4.48.20 PM.png]]
+- Algorithm -> PseudoCode -> a simple steps of instruction in order - in english , understandable language .
+- For every problem statement - steps to read the problem - Problem statement is a CONTRACT - 
+	- What is given - INPUT 
+	- What is required - OUTPUT
+	- What determines the result - RULES - Pay attention to words such as **every**, **at least**, **greater than**, **equal**, and **only if**. A small word can change the condition your solution needs.
+	- Which inputs are valid - CONSTRAINTS
+	- Where can behaviour change - EDGE CASES - like checking the boundary conditions - both valid and invalid . 
+- 3 errors - 
+	- Syntax Error - a grammar error with the syntax of the programming language
+	- Runtime Error - error during the execution of the program - eg missing file , dividing by 0 , etc
+	- Logical Error - the output is different than the expected behaviour

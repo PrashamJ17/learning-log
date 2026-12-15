@@ -1,0 +1,21 @@
+
+- Time complexity - is not the time taken to run a program , as the program may take different time in different machines to run
+	- Rate at which the time taken increases with respect to the input size --> TIME COMPLEXITY 
+- Big-OH notation - O(input_size) -> this is used to define the time complexity of a program
+- 3 rules for TC - 
+	- always chose the worst time - maximum possible time taken by a program . 
+	- it shouldn't be specified by a constant - like these many no. of steps , etc . 
+	- avoid lower values - since they don't have an effect as much as higher values have on the time 
+- Best case , worst case , average case - best case - is a constant time , worst case -> exponential time taken by a program . 
+- theta and omega notation - theta -> average case scenario , omega -> best case scenario
+
+- Space complexity -> memory space 
+- denoted by big-oh notation - O()
+- space complexity = auxiliary space  + input space
+- auxiliary space -> space that you take to solve the problem , eg result variable
+- input space -> space used to store the input variables
+- int a[n] -> space complexity = O(n)
+- You should avoid changing , modifying the input . - say a , b are input variables , don't do - b = a + b , no instead use extra variable , it is okay . 
+- Most online servers - like leetcode , code chef , etc - have servers where the code is run - almost every server take 1sec to run 10^8 operations . 
+- thus, time complexity ~ O(10^8) 
+- 
