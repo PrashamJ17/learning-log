@@ -7,7 +7,7 @@ def tupl():
     print(tup1)
 
     a,b,c = (1,2,3)
-    c,d,*others = (9,10,11,23,2441)
+    c,d,*others = (9,10,11,23,2441)  # noqa: F841
     print(others)
     print(a,b,c)
 
@@ -67,8 +67,8 @@ def set_opns() :
     
 
 def dicti():
-    d = {'name': 'Prasham', 'Age': 21}
-    d1 = dict()
+    d = {'name': 'Prasham', 'Age': 21}  # noqa: F841
+    d1 = dict()  # noqa: C408
 
     d2 = {1 : "Hi" , (39,48,'Hello'):'prasham'}
 
@@ -83,12 +83,12 @@ def dicti():
         }
     }
 
-    d3 = dict([('name','Pjain'),('age',21),(3,9)])
+    d3 = dict([('name','Pjain'),('age',21),(3,9)])  # noqa: C406
     
-    my_name = d3['name']
+    my_name = d3['name']  # noqa: F841
     num = d3.get('age')
 
-    for i in student :
+    for i in student :  # noqa: PLC0206
         print(i)
         print(student[i])
 
@@ -106,7 +106,7 @@ def dicti():
         print(f"{key} : {value}")
     print(student.items())
 
-    for i in student.keys():
+    for i in student.keys():  # noqa: SIM118
         print(i)
     print(student.keys())
 
@@ -135,7 +135,7 @@ def dicti():
     print(d2)
 
 
-    num = {i:i**2 for i in range(1,11)}
+    num = {i:i**2 for i in range(1,11)}  # noqa: F841
     
     distnace = {'delhi':1000,'mumbai':2000,'banglore':3000}
     miles = {key:values*0.62 for key,values in distnace.items()}

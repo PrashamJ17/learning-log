@@ -47,7 +47,7 @@ class Atm:
         else:
             #exit
             print("Thank you")
-            exit()
+            exit()  # noqa: PLR1722
 
     def create_pin(self):
         set_pin = input("Enter your pin: ")

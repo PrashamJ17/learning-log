@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
+                "file": "notes/DSA/Cpp STL.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "Cpp STL"
             }
           },
           {
@@ -95,7 +95,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "9f0ae18130943844",
@@ -200,6 +201,10 @@
   },
   "active": "8b6c347105c757ea",
   "lastOpenFiles": [
+    "dsa/tempCodeRunnerFile.cpp",
+    "dsa/cpp_stl",
+    "README.md",
+    "notes/DSA/Cpp STL.md",
     "notebooks/01-revison.ipynb",
     "notes/DSA/1 - Basics of Programming.md",
     "notes/DSA/2 - Time and Space Complexity.md",
@@ -216,7 +221,6 @@
     "screenshots/Screenshot 2026-12-12 at 2.54.07 PM.png",
     "screenshots/Screenshot 2026-12-12 at 3.03.02 PM.png",
     "screenshots/Screenshot 2026-12-12 at 3.17.04 PM.png",
-    "dsa/tempCodeRunnerFile.cpp",
     "dsa/2_Pattern_prblms",
     "dsa/1_Time_complexity",
     "dsa/2_Pattern_prblms.cpp",
@@ -226,7 +230,6 @@
     "dsa/dsa1.cpp",
     "screenshots",
     "notes/02-Shell_Scripts_.sh.md",
-    "notes/DSA",
     "notes/0.1 - SET UP.md"
   ]
 }
